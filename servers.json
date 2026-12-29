@@ -1,0 +1,24 @@
+{
+  "servers": [
+    {
+      "name": "Jkcoxson (Mac)",
+      "address": "https://mac-ani.jkcoxson.com",
+      "kind": 2
+    },
+    {
+      "name": "iloader",
+      "address": "https://ani.iloader.app",
+      "kind": 2
+    },
+    {
+      "name": "SideStore (New)",
+      "address": "https://new.ani.sidestore.io",
+      "kind": 2
+    },
+    {
+      "name": "StikStore",
+      "address": "https://ani3.stikstore.app",
+      "kind": 2
+    }
+  ]
+}
